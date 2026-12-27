@@ -4,14 +4,14 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ControlsTest {
-    @Test fun watchUpGoesBackButPhoneSwipesDown() {
-        val command = Controls.watchSwipe(2f, -90f, 40f)
+    @Test fun watchDownGoesBackAndPhoneSwipesDown() {
+        val command = Controls.watchSwipe(2f, 90f, 40f)
         assertEquals(Command.PREVIOUS, command)
         val stroke = Controls.phoneStrokes(command!!).single()
         assertTrue(stroke.endY > stroke.startY)
     }
-    @Test fun watchDownGoesNextButPhoneSwipesUp() {
-        val command = Controls.watchSwipe(0f, 90f, 40f)
+    @Test fun watchUpGoesNextAndPhoneSwipesUp() {
+        val command = Controls.watchSwipe(0f, -90f, 40f)
         assertEquals(Command.NEXT, command)
         val stroke = Controls.phoneStrokes(command!!).single()
         assertTrue(stroke.endY < stroke.startY)

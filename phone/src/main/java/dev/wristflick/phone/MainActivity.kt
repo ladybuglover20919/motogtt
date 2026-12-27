@@ -45,7 +45,7 @@ class MainActivity : Activity() {
         column.addView(label("WristFlick", 32f, Color.rgb(99, 230, 216)))
         column.addView(label("Your watch. Your next video.", 18f))
         column.addView(label("GALAXY WATCH 8 + ANDROID", 12f, Color.LTGRAY))
-        column.addView(label("Swipe UP on watch  →  Previous video\n\nSwipe DOWN on watch  →  Next video\n\nDouble-tap watch  →  Like video", 19f))
+        column.addView(label("Swipe UP on watch  →  Next video\n\nSwipe DOWN on watch  →  Previous video\n\nDouble-tap watch  →  Like video", 19f))
         serviceStatus = label("", 16f)
         sessionStatus = label("", 16f)
         lastResult = label("", 15f, Color.LTGRAY)

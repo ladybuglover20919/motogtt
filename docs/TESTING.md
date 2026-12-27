@@ -14,7 +14,7 @@ The source prototype is not hardware-verified yet. Even after a successful build
 
 ## Automated checks in the build workflow
 
-`ControlsTest` verifies the requested inverted watch/phone swipe directions, ignores short/horizontal movements, checks that a like consists of two separate taps at one point, ensures status requests never touch the screen, and rejects old/future timestamps. These tests do not simulate TikTok or Android's gesture dispatcher.
+`ControlsTest` verifies that the watch and phone swipe directions match, ignores short/horizontal movements, checks that a like consists of two separate taps at one point, ensures status requests never touch the screen, and rejects old/future timestamps. These tests do not simulate TikTok or Android's gesture dispatcher.
 
 The workflow runs Android lint and builds both modules. The APK check then verifies matching package IDs and signing certificates, which are required by Data Layer. Compiling and passing these checks still does not test watch/phone messaging on paired devices.
 
@@ -27,8 +27,8 @@ Record the Moto model year, Android version, Galaxy Watch OS version, TikTok ver
 | No accessibility permission | Watch shows setup message; no phone touches. | Not tested |
 | Service enabled but session disabled | Watch asks to enable remote; no phone touches. | Not tested |
 | TikTok full-screen feed + enabled session | Watch reports ready. | Not tested |
-| Swipe watch down once | One upward phone swipe; next video if supported by feed. | Not tested |
-| Swipe watch up once | One downward phone swipe; previous video if available. | Not tested |
+| Swipe watch up once | One upward phone swipe; next video if supported by feed. | Not tested |
+| Swipe watch down once | One downward phone swipe; previous video if available. | Not tested |
 | Double-tap watch once | One two-tap phone gesture; intended video's like state checked visually. | Not tested |
 | Single-tap watch | No command. | Not tested |
 | Short or horizontal watch motion | No command. | Not tested |

@@ -126,6 +126,6 @@ class WatchActivity : Activity(), MessageClient.OnMessageReceivedListener {
         if (!resumed) return
         pad.status = message
         pad.statusOk = ok
-        pad.contentDescription = "TikTok remote. Swipe up previous, swipe down next, double-tap like. $message"
+        pad.contentDescription = "TikTok remote. Swipe up next, swipe down previous, double-tap like. $message"
     }
 }

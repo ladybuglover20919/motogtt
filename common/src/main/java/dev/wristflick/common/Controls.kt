@@ -12,11 +12,11 @@ object Controls {
     /** Slow drags count too. Horizontal/diagonal and short movements do not. */
     fun watchSwipe(dx: Float, dy: Float, thresholdPx: Float): Command? {
         if (abs(dy) < thresholdPx || abs(dy) < abs(dx) * 1.4f) return null
-        return if (dy < 0) Command.PREVIOUS else Command.NEXT
+        return if (dy < 0) Command.NEXT else Command.PREVIOUS
     }
 
     fun phoneStrokes(command: Command): List<Stroke> = when (command) {
-        // The directions intentionally invert the requested watch gestures.
+        // The phone swipe matches the watch swipe: up for next, down for previous.
         Command.PREVIOUS -> listOf(Stroke(.48f, .28f, .73f, 0, 280))
         Command.NEXT -> listOf(Stroke(.48f, .73f, .28f, 0, 280))
         Command.LIKE -> listOf(
