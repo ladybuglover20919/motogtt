@@ -8,8 +8,8 @@ A native Galaxy Watch gesture remote for TikTok on an Android phone, prepared fo
 
 | On the watch | On the phone |
 | --- | --- |
-| Swipe up | Swipe down in TikTok to go to the previous video |
-| Swipe down | Swipe up in TikTok to go to the next video |
+| Swipe up | Swipe up in TikTok to go to the next video |
+| Swipe down | Swipe down in TikTok to go to the previous video |
 | Double-tap the screen | Double-tap the video to like it |
 
 Use these gestures **inside the open WristFlick watch app**. They are touchscreen gestures, not Samsung's finger-pinch or wrist gestures. The phone remains the video screen. There is no automatic scrolling.

@@ -40,7 +40,7 @@ class GesturePad(context: Context, private val command: (Command) -> Unit) : Vie
     init {
         isClickable = true
         isFocusable = true
-        contentDescription = "TikTok remote. Swipe up for previous video, down for next, double-tap to like."
+        contentDescription = "TikTok remote. Swipe up for next video, down for previous, double-tap to like."
     }
 
     override fun performClick(): Boolean {
@@ -96,10 +96,10 @@ class GesturePad(context: Context, private val command: (Command) -> Unit) : Vie
         canvas.drawCircle(x, y, size * .465f, paint)
         paint.style = Paint.Style.FILL
         text(canvas, "WRISTFLICK", x, y - size * .325f, size * .043f, Color.rgb(99, 230, 216), true)
-        text(canvas, "↑  PREVIOUS", x, y - size * .18f, size * .057f, Color.WHITE)
+        text(canvas, "↑  NEXT", x, y - size * .18f, size * .057f, Color.WHITE)
         text(canvas, "♥", x, y + size * .005f, size * .15f, Color.rgb(255, 104, 133))
         text(canvas, "DOUBLE-TAP TO LIKE", x, y + size * .09f, size * .039f, Color.LTGRAY)
-        text(canvas, "↓  NEXT", x, y + size * .235f, size * .057f, Color.WHITE)
+        text(canvas, "↓  PREVIOUS", x, y + size * .235f, size * .057f, Color.WHITE)
         val color = if (statusOk) Color.rgb(99, 230, 216) else Color.rgb(255, 203, 130)
         // Two lines keep feedback inside the round 40 mm display's lower safe region.
         val words = status.split(' ')
